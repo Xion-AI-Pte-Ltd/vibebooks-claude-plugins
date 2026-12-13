@@ -4,20 +4,18 @@ Connect your Vibebooks account and choose the companies you want to use in Claud
 
 With your confirmation and the required Vibebooks permissions, Claude can create and edit bill drafts, submit bills for review, return eligible bills to Draft, and create or edit Sales Hub invoice drafts. Complete bill approval and payment, or invoice approval and sending, in Vibebooks.
 
-Ask Jasmine a question about your selected company and continue the same saved conversation with a follow-up. Sending a message saves a turn and may consume Vibebooks credits.
+## Who answers Jasmine questions?
 
-In Claude Code, use `/mcp` to authenticate the Vibebooks connection. Start with `/vibebooks-public:vibebooks-context` for company workflows or `/vibebooks-public:ask-jasmine` for Jasmine.
+When you ask Jasmine a question, Claude sends it to Jasmine, the finance assistant operated by VibeBooks Pte. Ltd. Jasmine uses another AI model, Google Gemini, to write the answer. Google operates Gemini. Depending on the question, Jasmine may also use GPT models operated by OpenAI to plan how to answer it. Jasmine saves the conversation so you can ask follow-up questions. Messages may use existing Vibebooks credits.
+
+## Help and privacy
+
+[Documentation](https://github.com/Xion-AI-Pte-Ltd/vibebooks-claude-plugins/tree/main/plugins/vibebooks-public) · [Website](https://vibebooks.com/)
+
+If a company is missing, check your Vibebooks permissions and the companies you selected during sign-in. If you can read records but cannot save drafts, check write consent and company permissions.
 
 [Vibebooks support](https://vibebooks.com/contact/) · [Privacy policy](https://vibebooks.com/privacy-policy/) · [Terms of service](https://vibebooks.com/terms/)
 
 ## License and service access
 
-The plugin configuration, skills and documentation are free to use under the [MIT License](LICENSE). Xion.AI reserves rights to the Vibebooks logo and trademarks. Using the hosted service requires an authorized Vibebooks account. Your subscription and usage charges apply under the [Vibebooks terms of service](https://vibebooks.com/terms/).
-
-## Claude Code installation
-
-```text
-/plugin install vibebooks-public --marketplace Xion-AI-Pte-Ltd/vibebooks-claude-plugins
-```
-
-If a company is missing, check your Vibebooks permissions and the companies you selected during sign-in. If you can read records but cannot save drafts, check write consent and your company permissions.
+The plugin configuration, skills and documentation are free to use under the [MIT License](LICENSE). Xion.AI Pte Ltd reserves rights to the Vibebooks logo and trademarks. Using the hosted service requires an authorized Vibebooks account. Your subscription and usage charges apply under the [Vibebooks terms of service](https://vibebooks.com/terms/).

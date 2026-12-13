@@ -1,15 +1,14 @@
 {
   "metadata": {
-    "description": "Read company records and reports, draft bills and sales invoices, and ask Jasmine questions."
+    "description": "Read reports and draft bills and sales invoices. Google Gemini writes replies when you ask Jasmine."
   },
   "name": "vibebooks-public-plugins",
   "owner": {
-    "name": "Xion.AI Pte Ltd",
-    "url": "https://vibebooks.com/"
+    "name": "Xion AI Pte Ltd"
   },
   "plugins": [
     {
-      "description": "Read company records and reports, draft bills and sales invoices, and ask Jasmine questions.",
+      "description": "Read reports and draft bills and sales invoices. Google Gemini writes replies when you ask Jasmine.",
       "name": "vibebooks-public",
       "source": "./plugins/vibebooks-public"
     }
