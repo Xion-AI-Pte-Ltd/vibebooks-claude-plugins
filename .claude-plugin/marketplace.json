@@ -1,0 +1,17 @@
+{
+  "metadata": {
+    "description": "Read company records and reports, draft bills and sales invoices, and ask Jasmine questions."
+  },
+  "name": "vibebooks-public-plugins",
+  "owner": {
+    "name": "Xion.AI Pte Ltd",
+    "url": "https://vibebooks.com/"
+  },
+  "plugins": [
+    {
+      "description": "Read company records and reports, draft bills and sales invoices, and ask Jasmine questions.",
+      "name": "vibebooks-public",
+      "source": "./plugins/vibebooks-public"
+    }
+  ]
+}

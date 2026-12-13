@@ -1,0 +1,21 @@
+{
+  "author": {
+    "name": "Xion.AI Pte Ltd",
+    "url": "https://vibebooks.com/"
+  },
+  "description": "Read company records and reports, draft bills and sales invoices, and ask Jasmine questions.",
+  "displayName": "Vibebooks",
+  "documentationUrl": "https://github.com/Xion-AI-Pte-Ltd/vibebooks-claude-plugins/tree/main/plugins/vibebooks-public",
+  "homepage": "https://vibebooks.com/",
+  "keywords": [
+    "vibebooks",
+    "accounting",
+    "reports",
+    "jasmine"
+  ],
+  "license": "MIT",
+  "name": "vibebooks-public",
+  "privacyPolicyUrl": "https://vibebooks.com/privacy-policy/",
+  "repository": "https://github.com/Xion-AI-Pte-Ltd/vibebooks-claude-plugins",
+  "version": "1.0.1"
+}

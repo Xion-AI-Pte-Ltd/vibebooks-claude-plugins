@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "vibebooks": {
+      "oauth": {
+        "callbackPort": 43829,
+        "clientId": "vibebooks-claude-public-prod",
+        "scopes": "hermes:read hermes:write"
+      },
+      "type": "http",
+      "url": "https://mcp.vibebooks.com/mcp"
+    }
+  }
+}
