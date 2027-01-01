@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "description": "Read reports and draft bills and sales invoices. Google Gemini writes replies when you ask Jasmine."
+    "description": "Read reports, draft bills and review Sales Hub invoices, quotes, receipts, products, stock and subscriptions with Jasmine. Google Gemini writes replies when you ask Jasmine."
   },
   "name": "vibebooks-public-plugins",
   "owner": {
@@ -8,7 +8,7 @@
   },
   "plugins": [
     {
-      "description": "Read reports and draft bills and sales invoices. Google Gemini writes replies when you ask Jasmine.",
+      "description": "Read reports, draft bills and review Sales Hub invoices, quotes, receipts, products, stock and subscriptions with Jasmine. Google Gemini writes replies when you ask Jasmine.",
       "name": "vibebooks-public",
       "source": "./plugins/vibebooks-public"
     }

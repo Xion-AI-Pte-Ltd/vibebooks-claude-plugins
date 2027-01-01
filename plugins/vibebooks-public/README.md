@@ -2,7 +2,7 @@
 
 Connect your Vibebooks account and choose the companies you want to use in Claude. Ask “Show my Vibebooks companies” to get started. Select a company before asking for a report, unpaid bills, sales invoices, or Vault document metadata. Generating a financial report can update balances or queue ledger repairs.
 
-With your confirmation and the required Vibebooks permissions, Claude can create and edit bill drafts, submit bills for review, return eligible bills to Draft, and create or edit Sales Hub invoice drafts. Complete bill approval and payment, or invoice approval and sending, in Vibebooks.
+Review proposed Sales Hub changes to invoices, quotations, receipts, inventory, products and subscriptions. You can also prepare bills with supporting documents and submit eligible drafts for review. Inspect the saved preview before confirming or cancelling it. Confirming can change records or send an email. Bill approval and payment authorization stay in Vibebooks.
 
 ## Who answers Jasmine questions?
 
