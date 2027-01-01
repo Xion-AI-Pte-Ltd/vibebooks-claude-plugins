@@ -1,5 +1,11 @@
 # Vibebooks for Claude
 
+In Claude Code, install the plugin from the Vibebooks marketplace.
+
+```text
+/plugin install vibebooks-public --marketplace Xion-AI-Pte-Ltd/vibebooks-claude-plugins
+```
+
 Connect your Vibebooks account and choose the companies you want to use in Claude. Ask “Show my Vibebooks companies” to get started. Select a company before asking for a report, unpaid bills, sales invoices, or Vault document metadata. Generating a financial report can update balances or queue ledger repairs.
 
 Review proposed Sales Hub changes to invoices, quotations, receipts, inventory, products and subscriptions. You can also prepare bills with supporting documents and submit eligible drafts for review. Inspect the saved preview before confirming or cancelling it. Confirming can change records or send an email. Bill approval and payment authorization stay in Vibebooks.
